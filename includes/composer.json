@@ -1,0 +1,6 @@
+{
+    "require": {
+        "stripe/stripe-php": "^18.0",
+        "square/square": "^40.0"
+    }
+}
